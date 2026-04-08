@@ -1,6 +1,6 @@
 import { useState } from "react"
 import Navbar from "./components/Navbar"
-import Newsboard from "./components/newsboard"
+import Newsboard from "./components/Newsboard"
 
 
 
